@@ -1,8 +1,7 @@
 ![image](https://github.com/user-attachments/assets/9ff14e28-bda6-48a8-9978-45b6e73be6aa)
+[Demo Video](https://vimeo.com/1002763137)
 
 ## Overview
-
-[Demo Video](https://vimeo.com/1002763137)
 
 ## Feature Documentation
 
