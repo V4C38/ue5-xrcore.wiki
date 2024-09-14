@@ -4,6 +4,14 @@
 
 ### XRCoreUtilityFunctions
 
+## Connection System
+
+### XRConnectorComponent
+
+### XRConnectorSocket
+
+### Holograms
+
 ## UI Helpers
 
 ### Spatial Annotation
